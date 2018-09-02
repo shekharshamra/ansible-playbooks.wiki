@@ -6,3 +6,8 @@ Role Directory Structure
 - /etc/ansible/roles/apache was created successfully
 
 [root@ansible ~]# cd /etc/ansible/roles/apache
+
+[root@ansible apache]# ls
+
+defaults  files  handlers  meta  README.md  tasks  templates  tests  vars
+
