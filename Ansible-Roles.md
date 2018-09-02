@@ -3,7 +3,7 @@ Roles are ways of automatically loading certain vars_files, tasks, and handlers 
 
 Role Directory Structure
 
-tasks: contains the main list of tasks to be executed by the role.
+tasks- contains the main list of tasks to be executed by the role.
 
 handlers - contains handlers, which may be used by this role or even anywhere outside this role.
 
