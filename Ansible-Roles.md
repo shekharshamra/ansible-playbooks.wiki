@@ -3,7 +3,7 @@ Roles are ways of automatically loading certain vars_files, tasks, and handlers 
 
 Role Directory Structure
 
-tasks contains the main list of tasks to be executed by the role.
+tasks: contains the main list of tasks to be executed by the role.
 
 handlers - contains handlers, which may be used by this role or even anywhere outside this role.
 
@@ -16,6 +16,8 @@ files - contains files which can be deployed via this role.
 templates - contains templates which can be deployed via this role.
 
 meta - defines some meta data for this role. See below for more details.
+
+Create Ansible Role Directory structure:-
 
 [root@ansible ~]# ansible-galaxy init /etc/ansible/roles/apache --offline
 - /etc/ansible/roles/apache was created successfully
