@@ -10,39 +10,47 @@
 
     ansible <hostgroup> -m file -a "dest=/tmp/shekhar.txt mode=600 owner=shekhar group=shekhar"
 
+
 3. Reboot server
 
     ansible <hostgroup> -a "/sbin/reboot" -f 10
 
+
 4. Managing Packages
-  A. Installing Package
+     A. Installing Package
 
-    ansible <HostGroup> -m yum -a "name=httpd state=present"
+        ansible <HostGroup> -m yum -a "name=httpd state=present"
 
-  B. Ensure latest package is installed
 
-    ansible <HostGroup> -m yum -a "name=acme state=latest"
+     B. Ensure latest package is installed
+
+        ansible <HostGroup> -m yum -a "name=acme state=latest"
  
- C. Uninstall/Remove Package
+ 
+     C. Uninstall/Remove Package
 
-    ansible <HostGroup> -m yum -a "name=acme state=absent"
+        ansible <HostGroup> -m yum -a "name=acme state=absent"
+
 
 5. Managing Services:
 
-   A. Start Service
+     A. Start Service
    
-    Ansible webservers -m service -a "name=httpd state=started"
+        Ansible webservers -m service -a "name=httpd state=started"
 
-  B. Restart service
     
-     ansible webservers -m service -a "name=httpd state=restarted"
+     B. Restart service
+    
+       ansible webservers -m service -a "name=httpd state=restarted"
 
-  C. Stop Service:
+   
+     C. Stop Service:
   
-     ansible webservers -m service -a "name=httpd state=stopped"
+       ansible webservers -m service -a "name=httpd state=stopped"
+
 
 6. Add User:
      
-     ansible all -m user -a "name=foo password=<crypted password here>"
+       ansible all -m user -a "name=foo password=<crypted password here>"
 
-     ansible all -m user -a "name=foo state=absent"
+       ansible all -m user -a "name=foo state=absent"
