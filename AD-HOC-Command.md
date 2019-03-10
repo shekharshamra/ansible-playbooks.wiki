@@ -40,3 +40,9 @@
   C. Stop Service:
   
      ansible webservers -m service -a "name=httpd state=stopped"
+
+6. Add User:
+     
+     ansible all -m user -a "name=foo password=<crypted password here>"
+
+     ansible all -m user -a "name=foo state=absent"
