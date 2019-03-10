@@ -15,4 +15,28 @@
     ansible <hostgroup> -a "/sbin/reboot" -f 10
 
 4. Managing Packages
+  A. Installing Package
+
+    ansible <HostGroup> -m yum -a "name=httpd state=present"
+
+  B. Ensure latest package is installed
+
+    ansible <HostGroup> -m yum -a "name=acme state=latest"
  
+ C. Uninstall/Remove Package
+
+    ansible <HostGroup> -m yum -a "name=acme state=absent"
+
+5. Managing Services:
+
+   A. Start Service
+   
+    Ansible webservers -m service -a "name=httpd state=started"
+
+  B. Restart service
+    
+     ansible webservers -m service -a "name=httpd state=restarted"
+
+  C. Stop Service:
+  
+     ansible webservers -m service -a "name=httpd state=stopped"
