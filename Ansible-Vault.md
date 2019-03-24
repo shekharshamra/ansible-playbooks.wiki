@@ -11,3 +11,7 @@ ansible-vault edit playbook.yml
 3. Decrypt file
 
 ansible-vault decrypt playbook.yml
+
+4. run ansible playbook with vault
+
+ansible-playbook paybook.yml --ask-vault-pass
