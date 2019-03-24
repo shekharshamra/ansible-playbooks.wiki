@@ -8,3 +8,6 @@ Edit vault file
 
 ansible-vault edit playbook.yml
 
+Decrypt file
+
+ansible-vault decrypt playbook.yml
