@@ -1,13 +1,13 @@
 To encrypt decrypt ansible playbook etc
 
-Encrypt playbook
+1. Encrypt playbook
 
 ansible-vault create playbook.yml
 
-Edit vault file
+2. Edit vault file
 
 ansible-vault edit playbook.yml
 
-Decrypt file
+3. Decrypt file
 
 ansible-vault decrypt playbook.yml
