@@ -1,14 +1,14 @@
 1. Check connectivity between servers.
 
-    ansible <Hostgroup> -m ping
+    ansible webserver -m ping
 
 2. Copy file from source to destination
 
-    ansible <hostgroup> -m copy -a "src=/etc/hosts dest=/tmp/hosts"
+    ansible webserver -m copy -a "src=/etc/hosts dest=/tmp/hosts"
 
-    ansible <hostgroup> -m copy -a "src=/etc/hosts dest=/tmp/hosts"
+    ansible webserver -m copy -a "src=/etc/hosts dest=/tmp/hosts"
 
-    ansible <hostgroup> -m file -a "dest=/tmp/shekhar.txt mode=600 owner=shekhar group=shekhar"
+    ansible webserver -m file -a "dest=/tmp/shekhar.txt mode=600 owner=shekhar group=shekhar"
 
 
 3. Reboot server
